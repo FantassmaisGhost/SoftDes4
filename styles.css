@@ -1,51 +1,56 @@
 body {
     font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #f8f8f8;
+    background-color: white;
 }
-
 input, button {
     padding: 10px;
     margin: 10px;
 }
 
-#country-info, #bordering-countries {
-    margin-top: 20px;
-    padding: 10px;
-    border: 1px solid #ccc;
-    background: white;
-}
-.countrycard{
-    padding: 20px;
-    background-color: cyan;
-}
 .spinner {
-    /* Your styling */
     width: 50px;
-  height: 50px;
-  border: blue;        /* Light gray circle */
-  border-top: green; /* Blue top */
-  border-radius: 50%;            /* Makes it a circle */
-   animation: spin 1s linear infinite;  /* Required */
+    height: 50px;
+    margin: 20px auto;
+    border: 6px solid #ddd;
+    border-top: 6px solid #2563eb;
+    border-radius: 50%;
+    animation: spin 1s linear infinite; 
 }
+
 
 @keyframes spin {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
-.border-grid {
-    display: grid; /* or display: flex */
-    /* Additional layout properties */
+
+.country-card {
+    background: cyan;
     padding: 20px;
+    max-width: 200px;
+    border-radius: 8px;
 }
+.country-card img {
+    width: 100%;
+    height: auto;
+}
+
+
+.border-grid {
+    display: grid; 
+    gap: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
 .error {
-    color: #b00020;              /* Dark red text */
-    background-color: #ffe6e6;   /* Light red background */
-    border: 2px solid #b00020;   /* Red border */
-    padding: 10px;
+    background-color: #d32f2f;
+    color: white; 
+    padding: 12px;
+    margin: 20px auto;
+    max-width: 600px;
     border-radius: 6px;
+    text-align: center;
     font-weight: bold;
-    margin-top: 8px;
 }
 .hidden {
     display: none;
